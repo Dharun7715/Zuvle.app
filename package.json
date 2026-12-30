@@ -1,0 +1,1 @@
+{"name":"zuvle","version":"1.0.0","private":true,"description":"Zuvle shopping discovery and affiliate deals platform","scripts":{"start":"node server.js"},"engines":{"node":">=20"}}
